@@ -393,7 +393,7 @@ if not st.session_state.passcode_ok:
 # 6. THANH BÊN TRÁI (THÔNG TIN & CHUYỂN CHẾ ĐỘ)
 # ==========================================
 COURSE_LIST = [
-    "Đồ án Nền Móng",
+    "Nền và Móng",
     "Cơ học Đất",
     "Kết cấu Bê tông Cốt thép",
     "Sức bền Vật liệu",
