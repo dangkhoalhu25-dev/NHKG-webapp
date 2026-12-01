@@ -350,8 +350,8 @@ hero_svg = (
 banner_html = (
     '<div class="hero-banner">'
     '<div>'
-    '<div class="hero-badge">Khoa Kỹ thuật Công trình • ĐH Lạc Hồng</div>'
-    '<h1 class="hero-title">TRỢ LÝ ẢO N.H.K.G – NGƯỜI ĐỒNG HÀNH ĐỒ ÁN XÂY DỰNG</h1>'
+    '<div class="hero-badge">Khoa Kỹ thuật Công trình • Trường Đại học Lạc Hồng</div>'
+    '<h1 class="hero-title">TRỢ LÝ ẢO N.H.K.G (NGÀNH CNKT XÂY DỰNG) – NGƯỜI BẠN ĐỒNG HÀNH 24/7</h1>'
     '<p class="hero-subtitle">'
     'Không gian tự học 24/7 theo quy trình 4 bước: <b>Nhận diện</b> → <b>Hỏi</b> → <b>Kiểm chứng</b> → <b>Giải quyết</b>.<br>'
     'Đồng hành tháo gỡ vướng mắc, luyện phản xạ tra cứu TCVN và lưu trữ kho kinh nghiệm học tập cho cả lớp.'
