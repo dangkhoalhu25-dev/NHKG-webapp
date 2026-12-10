@@ -15,7 +15,7 @@ from google.genai import types
 # 1. CẤU HÌNH TRANG & ĐỒ HỌA GIAO DIỆN (CSS)
 # ==========================================
 st.set_page_config(
-    page_title="Trợ lý N.H.K.G - ĐH Lạc Hồng",
+    page_title="Trợ lý N.H.K.G - Trường Đại học Lạc Hồng",
     page_icon="🏗️",
     layout="wide",
 )
@@ -203,7 +203,7 @@ def get_gemini_client(api_key):
 
 
 COURSE_LIST = [
-    "Đồ án Nền Móng",
+    "Nền Móng",
     "Cơ học Đất",
     "Kết cấu Bê tông Cốt thép",
     "Sức bền Vật liệu",
@@ -535,8 +535,8 @@ hero_svg = (
 banner_html = (
     '<div class="hero-banner">'
     '<div>'
-    '<div class="hero-badge">Khoa Kỹ thuật Công trình • ĐH Lạc Hồng</div>'
-    '<h1 class="hero-title">TRỢ LÝ ẢO N.H.K.G – NGƯỜI ĐỒNG HÀNH ĐỒ ÁN XÂY DỰNG</h1>'
+    '<div class="hero-badge">Khoa Kỹ thuật Công trình • Trường Đại học Lạc Hồng</div>'
+    '<h1 class="hero-title">TRỢ LÝ ẢO N.H.K.G (NGÀNH CNKT XÂY DỰNG) – NGƯỜI BẠN ĐỒNG HÀNH 24/7</h1>'
     '<p class="hero-subtitle">'
     'Không gian tự học 24/7 theo quy trình 4 bước gắn Chuẩn đầu ra (CLO): <b>Nhận diện</b> → <b>Hỏi</b> → <b>Kiểm chứng</b> → <b>Giải quyết</b>.<br>'
     'Kiểm duyệt kiểm chứng TCVN, lưu nhật ký tự động và chia sẻ kho kinh nghiệm học tập cho cả lớp.'
